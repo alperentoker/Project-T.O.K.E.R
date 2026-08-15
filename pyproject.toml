@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-toker"
+version = "0.1.0"
+description = "Threat & Over-privileged Key Exposure Recovery - DevSecOps Secret Sentinel & Scanner"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Alperen" }
+]
+dependencies = [
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "textual>=0.50.0",
+    "pydantic>=2.0.0",
+    "httpx>=0.25.0",
+]
+
+[project.scripts]
+toker = "toker.cli:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

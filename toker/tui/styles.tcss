@@ -1,0 +1,173 @@
+Screen {
+    background: #090d16;
+    color: #c9d1d9;
+}
+
+/* Splash Screen Styling */
+SplashScreen {
+    align: center middle;
+    background: #090d16;
+}
+
+#splash-container {
+    width: 80;
+    height: 25;
+    content-align: center middle;
+    align: center middle;
+    border: solid #58a6ff;
+    background: #161b22;
+    padding: 1;
+}
+
+#splash-logo {
+    margin-bottom: 1;
+}
+
+#splash-status {
+    text-style: bold;
+    color: #7ee787;
+    margin-bottom: 1;
+    content-align: center middle;
+}
+
+#splash-progress {
+    width: 60;
+    margin: 1 0;
+}
+
+#splash-footer {
+    color: #8b949e;
+    content-align: center middle;
+    margin-top: 1;
+}
+
+/* Main Dashboard Styling */
+Header {
+    background: #161b22;
+    color: #58a6ff;
+    dock: top;
+    height: 3;
+    content-align: center middle;
+    text-style: bold;
+}
+
+Footer {
+    background: #161b22;
+    color: #8b949e;
+    dock: bottom;
+    height: 1;
+}
+
+#stats-bar {
+    layout: horizontal;
+    height: 3;
+    margin: 1 1 0 1;
+    background: #161b22;
+    border: solid #30363d;
+}
+
+.stat-box {
+    width: 1fr;
+    content-align: center middle;
+    text-style: bold;
+}
+
+#stat-files {
+    color: #58a6ff;
+}
+
+#stat-findings {
+    color: #f85149;
+}
+
+#stat-duration {
+    color: #7ee787;
+}
+
+#main-container {
+    layout: horizontal;
+    height: 1fr;
+    margin: 1;
+}
+
+#table-container {
+    width: 55%;
+    min-width: 45;
+    height: 100%;
+    border: solid #30363d;
+    background: #0d1117;
+}
+
+#table-container:focus-within {
+    border: solid #58a6ff;
+}
+
+DataTable {
+    height: 100%;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: auto;
+    scrollbar-size: 1 1;
+    scrollbar-color: #58a6ff #0d1117;
+    scrollbar-color-hover: #7ee787 #161b22;
+}
+
+#detail-container {
+    width: 45%;
+    min-width: 40;
+    height: 100%;
+    border: solid #30363d;
+    background: #161b22;
+    padding: 0 1;
+}
+
+#detail-container:focus-within {
+    border: solid #58a6ff;
+}
+
+#detail-title {
+    text-style: bold;
+    color: #58a6ff;
+    border-bottom: solid #30363d;
+    padding: 1 0;
+    margin-bottom: 1;
+}
+
+#detail-content {
+    height: 1fr;
+    overflow-x: auto;
+    overflow-y: auto;
+    scrollbar-size: 1 1;
+    scrollbar-color: #58a6ff #161b22;
+    scrollbar-color-hover: #7ee787 #21262d;
+    padding-right: 1;
+}
+
+#action-bar {
+    layout: horizontal;
+    height: 3;
+    margin: 0 1 1 1;
+    align: center middle;
+}
+
+Button {
+    margin: 0 1;
+    min-width: 12;
+    background: #21262d;
+    color: #c9d1d9;
+    border: none;
+}
+
+Button:hover {
+    background: #30363d;
+    color: #ffffff;
+}
+
+#btn-scrub {
+    background: #da3633;
+    color: #ffffff;
+}
+
+#btn-scrub:hover {
+    background: #f85149;
+}
