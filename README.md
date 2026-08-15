@@ -45,33 +45,85 @@ Taranan her dosya için özel güvenlik durumu üretir:
 
 ## 💻 Kurulum ve Kullanım
 
-### Bağımlılıkların Kurulumu
+### 📋 Ön Gereksinimler
+- **Python 3.10** veya üzeri
+- **Git** (Depoyu klonlamak için)
+
+---
+
+### 📥 1. Depoyu İndirme (Klonlama)
+
+Terminal veya komut satırınızı açıp projeyi bilgisayarınıza klonlayın ve proje dizinine geçin:
+
+```bash
+git clone https://github.com/alperentoker/Project-T.O.K.E.R.git
+cd Project-T.O.K.E.R
+```
+
+> 💡 *Alternatif olarak GitHub sayfasındaki **Code > Download ZIP** butonuna basarak projeyi indirebilir ve arşivden çıkartabilirsiniz.*
+
+---
+
+### 🐍 2. Sanal Ortam Oluşturma (Önerilen)
+
+Projelerin bağımlılıklarını sistem geneline karışmadan izole çalıştırmak için bir Python sanal ortamı oluşturun ve aktifleştirin:
+
+- **Windows (PowerShell / CMD):**
+  ```powershell
+  python -m venv venv
+  .\venv\Scripts\activate
+  ```
+- **Linux / macOS:**
+  ```bash
+  python3 -m venv venv
+  source venv/bin/activate
+  ```
+
+---
+
+### ⚙️ 3. Bağımlılıkların ve T.O.K.E.R.'ın Kurulumu
+
+Proje klasöründeyken uygulamayı ve bağımlılıklarını geliştirilebilir modda kurun:
+
 ```bash
 pip install -e .
 ```
 
-### 1. Görsel Klasör Seçici İle Başlatma
+---
+
+### 🚀 4. Uygulamayı Çalıştırma ve Kullanım
+
+#### A. Görsel Klasör Seçici İle Başlatma
+Klasör yolu yazmakla uğraşmadan işletim sistemi diyalog penceresinden klasör seçmek için:
 ```bash
 toker select
 ```
-veya ayrı terminal penceresinde tam ekran başlatmak için:
+veya tam ekran Cyberpunk TUI modunda başlatmak için:
 ```bash
 toker launch
 ```
 
-### 2. Belirli Bir Klasörü Taramak
+> 🪟 **Windows Kullanıcıları İçin:** Proje kökündeki `Launch_TOKER.bat` dosyasına çift tıklayarak da uygulamayı doğrudan başlatabilirsiniz.
+
+#### B. Belirli Bir Klasörü Doğrudan Taramak
 ```bash
 toker scan "C:\Yol\To\Projeniz"
 ```
 
-### 3. Rapor Dışa Aktarma (JSON & Markdown)
+#### C. Raporları Dışa Aktarma (JSON & Markdown)
 ```bash
 toker scan . --json-out rapor.json --md-out rapor.md
 ```
 
-### 4. Test Paketini Çalıştırma
+#### D. Git Pre-Commit Hook Entegrasyonu
+Projelerinizde `git commit` yapmadan önce otomatik sızıntı taraması yapılması için:
 ```bash
-python -m pytest
+toker install-hook
+```
+
+#### E. Test Paketini Çalıştırma
+```bash
+pytest
 ```
 
 ---
